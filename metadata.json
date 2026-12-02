@@ -1,0 +1,6 @@
+{
+  "name": "Pattern Bump Studio",
+  "description": "เครื่องมือสร้างแผนที่ความสูง บั๊มแมพ 16-bit และโมเดลนูนต่ำ 3D แบบเรียลไทม์สำหรับงาน CNC, ArtCAM, ZBrush และการพิมพ์ 3 มิติ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
